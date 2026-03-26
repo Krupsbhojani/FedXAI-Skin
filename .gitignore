@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+outputs/saliency/*.npy
+.claude/
+memory/
+*.egg-info/
+dist/
+build/
+.DS_Store
+medmnist_data/
+.venv/
+venv/
+*.ipynb_checkpoints/

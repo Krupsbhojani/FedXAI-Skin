@@ -1,0 +1,5 @@
+Strategy,Final Acc,Mean SSIM,SSIM Std,Drift,vs Local
+Local mean,0.5609172482552343,n/a,n/a,n/a,baseline
+FedAvg,0.716,0.758,0.105,Stable,+15.6%
+FedProx,0.724,0.642,0.155,Stable,+16.3%
+FedBN,0.716,0.758,0.105,Stable,+15.6%

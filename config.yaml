@@ -1,0 +1,41 @@
+seed: 42
+num_clients: 5
+num_rounds: 10
+local_epochs: 3
+learning_rate: 0.001
+num_classes: 7
+img_size: 224
+dataset: dermamnist
+
+# Strategy: fedavg | fedprox | fedbn
+# Override at runtime: python simulate.py --strategy fedprox
+strategy: fedavg
+
+fedprox_mu: 0.01          # proximal penalty coefficient (FedProx only)
+
+# Device: auto | cuda | cpu
+device: auto
+
+# Mixed precision — set false on CPU or 4GB VRAM
+use_mixed_precision: true
+use_grad_checkpoint: false
+
+# Non-IID partition severity (lower = more heterogeneous)
+# 0.1 = extreme skew, 0.5 = moderate, 1.0 = near-IID
+dirichlet_alpha: 0.5
+
+# Grad-CAM — DO NOT CHANGE. Targets model.features[-1] (last MBConv block)
+grad_cam_target: "features_last"
+
+# SSIM window for saliency comparison
+ssim_window_size: 11
+
+# Batch size guide:
+#   4GB VRAM -> 16
+#   6GB VRAM -> 24
+#   8GB VRAM -> 32
+#   CPU only -> 8
+batch_size: 32
+
+output_dir: outputs/
+log_level: INFO

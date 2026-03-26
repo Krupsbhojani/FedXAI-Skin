@@ -1,0 +1,102 @@
+{
+  "strategy": "fedbn",
+  "config": {
+    "seed": 42,
+    "num_clients": 5,
+    "num_rounds": 10,
+    "local_epochs": 3,
+    "learning_rate": 0.001,
+    "num_classes": 7,
+    "img_size": 224,
+    "dataset": "dermamnist",
+    "strategy": "fedbn",
+    "fedprox_mu": 0.01,
+    "device": "auto",
+    "use_mixed_precision": true,
+    "use_grad_checkpoint": false,
+    "dirichlet_alpha": 0.5,
+    "grad_cam_target": "features_last",
+    "ssim_window_size": 11,
+    "batch_size": 32,
+    "log_level": "INFO"
+  },
+  "rounds": {
+    "1": {
+      "ssim_mean": 0.6626683843213403,
+      "ssim_std": 0.16051735413305906,
+      "val_acc": 0.7014285714285714,
+      "weight_divergence": 0.0,
+      "val_loss": 0.8710176708868572
+    },
+    "2": {
+      "ssim_mean": 0.764223067519612,
+      "ssim_std": 0.13238727810827827,
+      "val_acc": 0.7078571428571429,
+      "weight_divergence": 0.0,
+      "val_loss": 0.81936190115554
+    },
+    "3": {
+      "ssim_mean": 0.810630627566949,
+      "ssim_std": 0.09654105704743246,
+      "val_acc": 0.7285714285714285,
+      "weight_divergence": 0.0,
+      "val_loss": 0.8462982742701258
+    },
+    "4": {
+      "ssim_mean": 0.7580718275585928,
+      "ssim_std": 0.11698589765815683,
+      "val_acc": 0.7292857142857143,
+      "weight_divergence": 0.0,
+      "val_loss": 0.8750938278649535
+    },
+    "5": {
+      "ssim_mean": 0.8045576504906202,
+      "ssim_std": 0.09175151416141819,
+      "val_acc": 0.7292857142857143,
+      "weight_divergence": 0.0,
+      "val_loss": 0.8920400246445622
+    },
+    "6": {
+      "ssim_mean": 0.7824648796733205,
+      "ssim_std": 0.08940024758622468,
+      "val_acc": 0.725,
+      "weight_divergence": 0.0,
+      "val_loss": 1.0415288825333118
+    },
+    "7": {
+      "ssim_mean": 0.777515327467613,
+      "ssim_std": 0.09040699125285866,
+      "val_acc": 0.72,
+      "weight_divergence": 0.0,
+      "val_loss": 1.0534986902347634
+    },
+    "8": {
+      "ssim_mean": 0.7666315059432138,
+      "ssim_std": 0.07046057936245155,
+      "val_acc": 0.7271428571428571,
+      "weight_divergence": 0.0,
+      "val_loss": 1.0890988474019936
+    },
+    "9": {
+      "ssim_mean": 0.7485336732719136,
+      "ssim_std": 0.10025231205601531,
+      "val_acc": 0.725,
+      "weight_divergence": 0.0,
+      "val_loss": 1.2277025873001133
+    },
+    "10": {
+      "ssim_mean": 0.707654566025212,
+      "ssim_std": 0.09919991049986963,
+      "val_acc": 0.7164285714285714,
+      "weight_divergence": 0.0,
+      "val_loss": 1.202140005486352
+    }
+  },
+  "drift": {
+    "drift_slope": 0.000674496947830548,
+    "drift_direction": "stable",
+    "first_round_ssim": 0.6626683843213403,
+    "last_round_ssim": 0.707654566025212,
+    "total_change": 0.0449861817038717
+  }
+}
