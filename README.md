@@ -36,9 +36,9 @@ exhibit extreme class imbalance and fine-grained visual differences between
 classes, making the saliency map region critically important for clinical
 interpretation: a clinician needs to know whether the model is attending to
 the actual lesion or to surrounding artifacts. Under non-IID Dirichlet
-partitioning with alpha=0.5, this project provides the first empirical study
-of explanation drift on skin cancer FL and demonstrates that FedProx
-significantly reduces drift compared to FedAvg.
+partitioning with alpha=0.5, this project provides an empirical study
+of explanation drift on skin cancer FL and compares FedAvg, FedProx, and FedBN
+on both accuracy and explanation consistency.
 
 ---
 
@@ -194,7 +194,7 @@ Edit `config.yaml` to match your hardware before running.
 ## Quickstart
 
 ```bash
-git clone https://github.com/yourusername/FedXAI-Skin
+git clone https://github.com/Krupsbhojani/FedXAI-Skin
 cd FedXAI-Skin
 pip install -r requirements.txt
 
@@ -292,13 +292,16 @@ SSIM thresholds as deployment acceptance criteria.
 
 ## Citation
 
+If you use this code or find it useful, please cite the repository:
+
 ```bibtex
 @misc{fedxai-skin-2025,
   title={FedXAI-Skin: Federated Learning with Explanation Consistency
          Measurement on Skin Cancer},
   author={Bhojani, Krushil},
   year={2025},
-  url={https://github.com/yourusername/FedXAI-Skin}
+  howpublished={GitHub repository},
+  url={https://github.com/Krupsbhojani/FedXAI-Skin}
 }
 ```
 
